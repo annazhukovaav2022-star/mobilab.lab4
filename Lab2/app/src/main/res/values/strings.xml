@@ -1,0 +1,7 @@
+<resources>
+<<<<<<< HEAD
+    <string name="app_name">Lab1</string>
+=======
+    <string name="app_name">Lab2</string>
+>>>>>>> c32f25e (lab2)
+</resources>

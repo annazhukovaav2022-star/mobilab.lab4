@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<<<<<<< HEAD
+    <style name="Theme.Lab1" parent="android:Theme.Material.Light.NoActionBar" />
+=======
+    <style name="Theme.Lab2" parent="android:Theme.Material.Light.NoActionBar" />
+>>>>>>> c32f25e (lab2)
+</resources>
